@@ -1,16 +1,13 @@
-## Hi there 👋
+Hello,
+My name is Trevor Baale
+I am a computer science student.
+I attend Victoria University
+I am currently working on become a cloud specialist
 
-<!--
-**MujuniTrevorBaale/MujuniTrevorBaale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IN MY GITHUB PROFILE
 
-Here are some ideas to get you started:
+    My small attendance tracking application, @ATTENDANCEFLOWG
+    My personal secure scalable AWS Cloud infrastructure
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+Follow along    
