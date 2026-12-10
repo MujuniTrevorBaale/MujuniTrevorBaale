@@ -1,5 +1,5 @@
 Hello,
-My name is Trevor Baale
+My name is Mujuni Trevor Baale
 I am a computer science student.
 I attend Victoria University
 I am currently working on becoming a cloud specialist
